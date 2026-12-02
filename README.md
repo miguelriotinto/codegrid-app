@@ -19,6 +19,10 @@
   <img src="https://img.shields.io/badge/data%20collected-none-green" alt="No data collected">
 </p>
 
+<p align="center">
+  <img src="assets/readme/hero.png" width="860" alt="Code[Grid] on a 3 × 3 grid: TextEdit, Terminal and Finder tiled side by side in three columns, with no borders or overlays">
+</p>
+
 ---
 
 Code[Grid] is a minimalist tiling window manager for macOS. It works the way Hyprland does: open a window and it takes its place in the layout, splitting the space with the windows already there. Every window sits on whole cells of a grid, so layouts stay tidy on any screen. Move focus, swap windows, flip splits, and send windows to other workspaces with the same keys you use in Hyprland.
