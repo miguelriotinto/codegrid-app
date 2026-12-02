@@ -60,11 +60,11 @@ Every key can be changed in Settings, and so can the leader. ⌥K was chosen so 
 
 Each display is divided into a fixed grid: **3 × 3** on large displays (2560 pt wide or more) and **2 × 2** on laptops. Every tiled window takes a rectangle of whole cells, and together they fill the grid. Code[Grid] asks which grid you want for each display the first time it starts; change it any time in Settings › General › Displays. The choice follows the display, wherever you arrange it.
 
-A new window takes half of the focused window's cells. Growing a window over a neighbor's last cell moves that neighbor into the largest window left. When no cell is free, the window floats until one opens up. Dragging a window's edge snaps it to the nearest cell line.
+A new window takes half of the largest window's cells. On 3 × 3, one window fills the screen, two share it two-thirds and one-third, three are three columns, and a fourth takes one cell of a column. Growing a window over a neighbor's last cell moves that neighbor into the largest window left. When no cell is free, the window floats until one opens up. Dragging a window's edge snaps it to the nearest cell line.
 
 ## What it does
 
-- **Tiles automatically.** Each new window splits the focused one along its longer side, on whole cells, with Hyprland's gaps (5 pt between windows, 20 pt at the edges).
+- **Tiles automatically.** Each new window splits the largest one along its longer side, on whole cells, with Hyprland's gaps (5 pt between windows, 20 pt at the edges).
 - **Ten workspaces.** A workspace opens on the monitor you're using, so one monitor can hold several. Windows on hidden workspaces are tucked into a corner, never closed.
 - **Multiple monitors.** Focus and windows move across at the screen edge. Unplug a monitor and its windows come over; plug it back in and they go home.
 - **Stubborn apps.** Apps that refuse to shrink get a larger span, a cell at a time; if none is big enough, they float. Native fullscreen apps, Finder tabs, and apps that stop responding are left alone.
