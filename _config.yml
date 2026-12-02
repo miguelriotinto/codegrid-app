@@ -1,0 +1,6 @@
+title: Code[Grid]
+description: Hyprland-style tiling for your Mac.
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+  - assets/readme
