@@ -27,19 +27,20 @@ There are no borders, overlays, or animations. The only thing on screen is a sma
 
 ## How it works
 
-Press **⌥K** (the leader), then a key. Code[Grid] calls this grid mode. Arrow keys repeat while grid mode is on. Any other key does one thing and ends it. Grid mode also ends after 1.5 seconds without a key. The menu bar icon fills in while it's on.
+Press **⌥K** (the leader), then a key. Code[Grid] calls this grid mode. Arrow keys, with or without ⇧, ⌥ or ⌥⇧, repeat while grid mode is on. Any other key does one thing and ends it. Grid mode also ends after 1.5 seconds without a key. The menu bar icon fills in while it's on.
 
 | After ⌥K | Does |
 |---|---|
 | ← → ↑ ↓ | Focus the window in that direction (crosses monitors) |
-| ⇧ + arrow | Swap with that window, or move to the next monitor |
+| ⇧ + arrow | Move the window one cell that way (at the screen edge, to the next monitor) |
+| ⌥ + arrow | Expand the window one cell that way |
+| ⌥⇧ + arrow | Shrink the window one cell from that side |
 | 1 … 0 | Switch to workspace 1–10 |
 | ⇧1 … ⇧0 | Move the window to workspace 1–10 and follow it |
+| ⌥1 … ⌥0 | Send the window to workspace 1–10 and stay |
 | [ / ] | Left column / right column (a half on 2 × 2, a third on 3 × 3) |
 | U I N M | Top-left, top-right, bottom-left, bottom-right cell |
 | F | Fullscreen inside the layout (F again to go back) |
-| J | Flip the split at its middle cell line |
-| = / - | Grow / shrink the window by one cell |
 | V | Float or tile the window |
 | S / ⇧S | Show the scratchpad / send the window to it |
 | C | Close the window |
@@ -47,12 +48,14 @@ Press **⌥K** (the leader), then a key. Code[Grid] calls this grid mode. Arrow 
 | R | Retile the workspace |
 | P | Pause or resume Code[Grid] |
 
+**⌃⌥R** retiles the workspace directly, without the leader.
+
 Every key can be changed in Settings, and so can the leader. ⌥K was chosen so it doesn't clash with Code[Whisper] or Code[Dock].
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/settings-dark.png">
-    <img src="assets/readme/settings-light.png" width="520" alt="Code[Grid] Settings: leader, grid mode timeout, display grids, gaps, terminal, open at login">
+    <img src="assets/readme/settings-light.png" width="520" alt="Code[Grid] Settings: leader, retile shortcut, grid mode timeout, display grids, gaps, terminal, open at login">
   </picture>
 </p>
 
@@ -60,7 +63,7 @@ Every key can be changed in Settings, and so can the leader. ⌥K was chosen so 
 
 Each display is divided into a fixed grid: **3 × 3** on large displays (2560 pt wide or more) and **2 × 2** on laptops. Every tiled window takes a rectangle of whole cells, and together they fill the grid. Code[Grid] asks which grid you want for each display the first time it starts; change it any time in Settings › General › Displays. The choice follows the display, wherever you arrange it.
 
-A new window takes half of the largest window's cells. On 3 × 3, one window fills the screen, two share it two-thirds and one-third, three are three columns, and a fourth takes one cell of a column. Growing a window over a neighbor's last cell moves that neighbor into the largest window left. When no cell is free, the window floats until one opens up. Dragging a window's edge snaps it to the nearest cell line.
+A new window takes half of the largest window's cells. On 3 × 3, one window fills the screen, two share it two-thirds and one-third, three are three columns, and a fourth takes one cell of a column. Whatever you do to a window (move it, expand or shrink it, drag an edge, a corner or its title bar), it lands on whole cells and the other windows rearrange around it, moving as little as possible. Dragging snaps to the nearest cell line. When no cell is free, a window floats until one opens up.
 
 ## What it does
 
