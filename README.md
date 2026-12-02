@@ -80,7 +80,7 @@ A new window takes half of the largest window's cells. On 3 × 3, one window fil
 - **Mac App Store.** macOS doesn't let sandboxed apps move other apps' windows, so Code[Grid] is only available here.
 - **Animations, borders, highlights.** By design.
 
-## Download
+## Install
 
 **[Download the latest version](https://github.com/miguelriotinto/codegrid-app/releases/latest)**. It's `CodeGrid-<version>.dmg` under *Assets*.
 
@@ -90,8 +90,52 @@ On first launch Code[Grid] asks for **Accessibility** permission (System Setting
 
 ## Privacy
 
-Code[Grid] makes no network connections and collects nothing. See the [privacy policy](https://miguelriotinto.github.io/codegrid-app/privacy).
+Code[Grid] makes no network connections and collects nothing. 
+- **No network access.** Code[Grid] never connects to the internet.
+- **Window positions and settings** stay on your Mac, in `~/Library/Application Support/CodeGrid/`.
+- No accounts, no analytics, no ads, no tracking.
+
+Read the full [Privacy Policy](https://miguelriotinto.github.io/codegrid-app/privacy.html).
+
+## Questions
+
+<details>
+<summary><b>Nothing tiles at all</b></summary>
+
+Open System Settings › Privacy & Security › Accessibility, switch Code[Grid] off and on again, and wait a second. Code[Grid] needs to be in Applications and opened from there.
+</details>
+
+<details>
+<summary><b>A window is in the wrong place</b></summary>
+
+Press **⌥K**, then **R** to retile the workspace, or press **⌃⌥R**.
+</details>
+
+<details>
+<summary><b>Why isn't it on the Mac App Store?</b></summary>
+
+macOS doesn't let sandboxed apps move other apps' windows, so Code[Grid] ships as a notarized download.
+</details>
+
+<details>
+<summary><b>How do I uninstall Code[Grid]?</b></summary>
+
+Quit it from the menu bar icon (every hidden window comes back on screen), then drag Code[Grid] from Applications to the Bin.
+</details>
 
 ## Support
 
-[miguelriotinto.github.io/codegrid-app](https://miguelriotinto.github.io/codegrid-app/)
+Questions, problems, or ideas? Write to **[miguel.rio.tinto@gmail.com](mailto:miguel.rio.tinto@gmail.com)**, or see the [Support page](https://miguelriotinto.github.io/codegrid-app/). Release notes are in [Releases](https://github.com/miguelriotinto/codegrid-app/releases).
+
+---
+
+<p align="center">
+  <sub>Part of the Code[] family:
+  <a href="https://github.com/miguelriotinto/codewhisper-app">Code[Whisper]</a> ·
+  <a href="https://github.com/miguelriotinto/CodeRelay">Code[Relay]</a> ·
+  <a href="https://github.com/miguelriotinto/homebrew-codeproxy">Code[Proxy]</a> ·
+  <a href="https://github.com/miguelriotinto/codemark-app">Code[Mark]</a> ·
+  <a href="https://github.com/miguelriotinto/codelock-app">Code[Lock]</a> ·
+  <a href="https://github.com/miguelriotinto/codegrid-app">Code[Grid]</a> ·
+  <a href="https://github.com/miguelriotinto/codedock-app">Code[Dock]</a></sub>
+</p>
