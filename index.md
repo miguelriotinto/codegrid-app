@@ -22,14 +22,15 @@ Press **⌥K**, then:
 | Key | Does |
 |---|---|
 | ← → ↑ ↓ | Focus in that direction |
-| ⇧ + arrow | Swap or move window |
+| ⇧ + arrow | Move the window one cell |
+| ⌥ + arrow | Expand the window one cell |
+| ⌥⇧ + arrow | Shrink the window one cell |
 | 1 … 0 | Switch workspace |
 | ⇧1 … ⇧0 | Move window to workspace and follow |
-| [ / ] | Left / right half |
-| U I N M | Quarters |
+| ⌥1 … ⌥0 | Send window to workspace and stay |
+| [ / ] | Left / right column |
+| U I N M | Corner cells |
 | F | Fullscreen |
-| J | Flip split |
-| = / - | Grow / shrink |
 | V | Float or tile |
 | S / ⇧S | Scratchpad |
 | C | Close window |
@@ -45,4 +46,4 @@ Change any key, and the leader itself, in Settings (⌘, from the menu bar icon)
 - **A window is in the wrong place.** Press ⌥K, then R to retile the workspace.
 - **Something else.** Copy `~/Library/Application Support/CodeGrid/state.txt` into your email. It says what Code[Grid] thinks each workspace holds.
 
-[Privacy policy](privacy)
+[Privacy Policy](privacy.html)
